@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+</style>
+    <title> Jesus Ramos - Landing Page </title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <details class="accordion-nav">
+                <summary class="nav-link">Menú</summary>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#linktree" class="nav-link">Mis Redes</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </details>
+        </nav>
+    </header>
+
+    <section id="inicio" class="section profile-section">
+        <div class="profile-container">
+            <img src="./logo.jpg" alt="Tu Foto de Perfil" class="profile-photo">
+            <h1 class="profile-name">Jesus Ramos</h1>
+            <p class="profile-summary">
+                Interesado en la mecánica industrial, el mantenimiento preventivo y correctivo de equipos, así como en la optimización de procesos productivos. Apasionado por aprender nuevas tecnologías aplicadas a la industria y por desarrollar soluciones prácticas que mejoren la eficiencia en talleres y fábricas.</p>
+            </p>
+            <div class="contact-info">
+                <p><strong>Correo:</strong><a href="mailto:Jmramosp23@gmail.com">Jmramosp23@gmail.com</a></p>
+                <p><strong>Teléfono:</strong><a href="https://wa.me/+314 331 3994" target="_blank" rel="noopener noreferrer">+57 314 331 3994</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Estudios y Experiencia</h2>
+        <div class="section-content">
+            <h3>Estudios Realizados</h3>
+            <ul class="list">
+                <li>
+                    <h4>Académico | Institucion CASD</h4>
+                    <p>Técnico en Mecánica Industrial | Año de Finalización: 2025</p>
+                    <P>Descripción:Profesional capacitado en el montaje, ajuste y reparación de sistemas mecánicos en entornos industriales. Su experiencia abarca desde el manejo de herramientas de precisión hasta la implementación de soluciones que optimizan el rendimiento de la maquinaria. Se distingue por su responsabilidad, habilidades técnicas y compromiso con la calidad, asegurando procesos productivos confiables y eficientes.</P>
+                </li>
+                <li>
+                    <h4>Tecnología en Mantenimiento Mecánico Industrial  | Institucion CASD</h4>
+                    <p>Período: Experiencia continua</p>
+                    <p>Descripción:reparación y optimización de equipos industriales. Con experiencia en el mantenimiento preventivo y correctivo de maquinaria, garantiza la continuidad operativa de los procesos productivos. Se destaca por su capacidad de análisis, compromiso con la seguridad y orientación a la eficiencia, aportando soluciones técnicas que prolongan la vida útil de los equipos y reducen tiempos de inactividad.</p>
+                </li>
+            </ul>
+
+            <h3>Experiencia Laboral</h3>
+            <ul class="list">
+                <li>
+                    <h4>Auxiliar de Mantenimiento | Taller Industrial</h4>
+                    <p>Enero 2024 - Actualidad 
+                    <br>Descripción: Reparación de pulidoras, taladros y equipos de soldadura.</p>
+                </li>
+                <li>
+                    <h4> Técnico de Producción | Taller Industrial </h4>
+                    <p>Enero 2024 - Actualidad 
+                    <br>Descripción: Supervisión de máquinas, ajuste de piezas y aplicación de mantenimiento preventivo.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section skills-section">
+        <h2 class="section-title">Habilidades</h2>
+        <div class="skills-container">
+            <div class="skill-group">
+                <h3>Habilidades Técnicas</h3>
+                <ul class="list-inline">
+                    <li>Montaje y reparación de equipos mecánicos</li>
+                    <li>Diagnóstico de fallas en sistemas industriales</li>
+                    <li>Interpretación de planos y diagramas técnicos</li>
+                    <li>Organización y responsabilidad en entornos de taller</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>Habilidades Blandas</h3>
+                <ul class="list-inline">
+                    <li>Responsabilidad</li>
+                    <li>comunicación asertiva</li>
+                    <li>Pensamiento crítico</li>
+                    <li>puntualidad</li>
+                    <li>disciplina</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="linktree" class="section linktree-section">
+        <h2 class="section-title">Mis Redes y Proyectos</h2>
+        <div class="linktree-container">
+            <img src="./logo.jpg" alt="Tu Foto de Perfil" class="profile-photo">
+            <a href="" target="_blank" class="linktree-link"><strong>Instagram</strong></a>
+            <a href="" target="_blank" class="linktree-link"><strong>Facebook</strong></a>
+            <a href="" target="_blank" class="linktree-link"><strong>Tiktok</strong></a>
+            </div>
+    </section>
+
+    <section id="contacto" class="section contact-section">
+        <h2 class="section-title">Contáctame</h2>
+        <form action="https://formspree.io/f/tu-email-de-formspree" method="POST" class="contact-form">
+            <input type="text" name="nombre" placeholder="Tu Nombre" required>
+            <input type="email" name="_replyto" placeholder="Tu Correo Electrónico" required>
+            <textarea name="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+            <button type="submit" class="submit-button">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Jesus Ramos <br> Todos los derechos reservados.</p>
+        <p>Desde el ❤️ del CASD para todo el mundo</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
